@@ -2,7 +2,7 @@
 
 Kartu ucapan Tahun Baru interaktif berlatar aurora, pegunungan salju, dan danau.
 
-**Buka di sini:** https://widya2027.vercel.app
+**Buka di sini:** https://sebuahkata.vercel.app
 
 ## Fitur
 
